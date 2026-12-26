@@ -1,0 +1,1 @@
+if("IntersectionObserver"in window){document.documentElement.classList.add("js");const o=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");o.unobserve(x.target)}}),{rootMargin:"0px 0px 100px"});document.querySelectorAll(".rv").forEach(e=>o.observe(e))}
